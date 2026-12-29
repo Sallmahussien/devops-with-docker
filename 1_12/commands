@@ -1,0 +1,2 @@
+docker build -t front-image .
+docker run -d -p 5001:5001 front-image
